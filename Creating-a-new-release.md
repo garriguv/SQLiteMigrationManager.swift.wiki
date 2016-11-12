@@ -1,4 +1,4 @@
-SQLiteMigrastionManager.swift is available on CocoaPods and Carthage. These are the steps needed to draft a new release:
+`SQLiteMigrastionManager.swift` is available on CocoaPods and Carthage. These are the steps needed to draft a new release:
 
 1. Update the version number in `SQLiteMigrationManager.swift.podspec`
 2. Make sure that the example project still works
